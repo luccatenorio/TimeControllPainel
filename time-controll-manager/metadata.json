@@ -1,0 +1,5 @@
+{
+  "name": "Time Controll Manager",
+  "description": "Administrative dashboard for Time Controll to manage client automations for Meta Ads and WhatsApp reporting.",
+  "requestFramePermissions": []
+}
